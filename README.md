@@ -1,6 +1,7 @@
 [![Contributors][contributors-shield]][contributors-url]
 [![Forks][forks-shield]][forks-url]
 [![Stargazers][stars-shield]][stars-url]
+[![Open Issues][issues-shield]][issues-url]
 [![Pedrobot][Pedrobot-shield]][Pedrobot-url]
 
 [Pedrobot-shield]: https://img.shields.io/badge/-Pedrobot-black.svg?style=for-the-badge&logo=Pedrobot&colorB=blue
@@ -9,11 +10,14 @@
 [contributors-shield]: https://img.shields.io/github/contributors/almtzr/Pedro.svg?style=for-the-badge&colorB=red
 [contributors-url]: https://github.com/almtzr/Pedro/graphs/contributors
 
-[forks-shield]: https://img.shields.io/github/forks/almtzr/Pedro.svg?style=for-the-badge&colorB=yellow
+[forks-shield]: https://img.shields.io/github/forks/almtzr/Pedro.svg?style=for-the-badge&colorB=blue
 [forks-url]: https://github.com/almtzr/Pedro/network/members
 
-[stars-shield]: https://img.shields.io/github/stars/almtzr/Pedro.svg?style=for-the-badge&colorB=orange
+[stars-shield]: https://img.shields.io/github/stars/almtzr/Pedro.svg?style=for-the-badge&colorB=yellow
 [stars-url]: https://github.com/almtzr/Pedro/stargazers
+
+[issues-shield]: https://img.shields.io/github/issues/almtzr/Pedro?style=for-the-badge&colorB=green
+[issues-url]: https://github.com/almtzr/Pedro/issues
 
 <br>
 
