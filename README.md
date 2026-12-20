@@ -51,6 +51,11 @@ Each Pedro repository serves a specific role in the ecosystem:
 
 <br>
 <div align="left">
+    <img src="img/unlock_gear.png" width="100%">
+</div>
+
+<br>
+<div align="left">
     <img src="img/repeat_mode.gif" width="100%">
 </div>
 <br>
